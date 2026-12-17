@@ -1,0 +1,340 @@
+{
+  "generated_at_utc": "2026-12-17T06:35:45.391723+00:00",
+  "raw_row_counts": {
+    "courses.csv": 22,
+    "assessments.csv": 206,
+    "vle.csv": 6364,
+    "studentInfo.csv": 32593,
+    "studentRegistration.csv": 32593,
+    "studentAssessment.csv": 173912,
+    "studentVle.csv": 10655280
+  },
+  "cleaned_row_counts": {
+    "learners_raw_merged": 32593,
+    "learners_pre_start_removed": 3097,
+    "learners_active_clean": 29496,
+    "studentVle_raw": 10655280,
+    "studentVle_exact_dupes_removed": 787170,
+    "studentVle_deduplicated": 9868110,
+    "studentVle_pre_start_removed": 16933,
+    "studentVle_active_clean": 9851177,
+    "studentAssessment_raw": 173912,
+    "studentAssessment_pre_start_removed": 59,
+    "studentAssessment_active_clean": 173853,
+    "weekly_engagement_rows": 2569,
+    "activity_type_summary_rows": 683,
+    "assessment_dropoff_rows": 618
+  },
+  "missing_values_raw": {
+    "courses.csv": {
+      "code_module": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "code_presentation": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "module_presentation_length": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      }
+    },
+    "assessments.csv": {
+      "code_module": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "code_presentation": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "id_assessment": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      },
+      "assessment_type": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "date": {
+        "null_count": 11,
+        "null_pct": 5.34,
+        "dtype": "float64"
+      },
+      "weight": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "float64"
+      }
+    },
+    "vle.csv": {
+      "id_site": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      },
+      "code_module": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "code_presentation": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "activity_type": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "week_from": {
+        "null_count": 5243,
+        "null_pct": 82.385,
+        "dtype": "float64"
+      },
+      "week_to": {
+        "null_count": 5243,
+        "null_pct": 82.385,
+        "dtype": "float64"
+      }
+    },
+    "studentInfo.csv": {
+      "code_module": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "code_presentation": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "id_student": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      },
+      "gender": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "region": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "highest_education": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "imd_band": {
+        "null_count": 1111,
+        "null_pct": 3.409,
+        "dtype": "str"
+      },
+      "age_band": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "num_of_prev_attempts": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      },
+      "studied_credits": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      },
+      "disability": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "final_result": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      }
+    },
+    "studentRegistration.csv": {
+      "code_module": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "code_presentation": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "id_student": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      },
+      "date_registration": {
+        "null_count": 45,
+        "null_pct": 0.138,
+        "dtype": "float64"
+      },
+      "date_unregistration": {
+        "null_count": 22521,
+        "null_pct": 69.098,
+        "dtype": "float64"
+      }
+    },
+    "studentAssessment.csv": {
+      "id_assessment": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      },
+      "id_student": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      },
+      "date_submitted": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      },
+      "is_banked": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      },
+      "score": {
+        "null_count": 173,
+        "null_pct": 0.099,
+        "dtype": "float64"
+      }
+    },
+    "studentVle.csv": {
+      "code_module": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "code_presentation": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "str"
+      },
+      "id_student": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      },
+      "id_site": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      },
+      "date": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      },
+      "sum_click": {
+        "null_count": 0,
+        "null_pct": 0.0,
+        "dtype": "int64"
+      }
+    }
+  },
+  "missing_value_treatments": {
+    "studentInfo.imd_band": {
+      "missing_count": 1111,
+      "treatment": "Imputed '?' / NaN as 'Unknown' to retain all learners without dropping demographic rows."
+    },
+    "studentRegistration.date_registration": {
+      "missing_count": 45,
+      "treatment": "Retained rows; flagged missing_date_registration=True and left date_registration as NaN."
+    },
+    "studentRegistration.date_unregistration": {
+      "missing_count": 22521,
+      "treatment": "Expected NaN for learners who never formally withdrew (Distinction, Pass, Fail, or informal drop)."
+    },
+    "studentAssessment.score": {
+      "missing_count": 173,
+      "treatment": "Retained submission record for submission counts; left score as NaN so mean_score ignores ungraded entries."
+    },
+    "assessments.date": {
+      "missing_count": 11,
+      "treatment": "All 11 missing dates are final Exams; imputed due_day with module_presentation_length and flagged raw_date_missing=True."
+    },
+    "vle.week_from_and_week_to": {
+      "missing_count": 5243,
+      "treatment": "Left as-is in raw metadata; dashboard uses actual studentVle.date timestamps rather than planned week_from/week_to."
+    }
+  },
+  "removed_rows_log": [
+    {
+      "table": "studentVle.csv",
+      "rows_removed": 787170,
+      "reason": "Exact duplicate rows across all 6 columns (known OULAD export artifact)."
+    },
+    {
+      "table": "studentInfo + studentRegistration",
+      "rows_removed": 3097,
+      "reason": "Pre-start unregistrations (date_unregistration <= 0): withdrew before Day 0 course start ({'Withdrawn': 3089, 'Fail': 8})."
+    },
+    {
+      "table": "studentVle.csv (deduped)",
+      "rows_removed": 16933,
+      "reason": "Pre-course VLE clicks belonging exclusively to the 3,097 removed pre-start unregistrations."
+    },
+    {
+      "table": "studentAssessment.csv",
+      "rows_removed": 59,
+      "reason": "Assessment rows belonging to the removed pre-start unregistrations (e.g., banked credits)."
+    }
+  ],
+  "integrity_checks": {
+    "student_info_pk_duplicates": 0,
+    "student_reg_pk_duplicates": 0,
+    "student_info_vs_reg_mismatch": 0,
+    "orphan_student_assessment_ids": 0,
+    "orphan_student_assessment_students": 0,
+    "orphan_student_vle_sites": 0,
+    "nonpositive_vle_clicks": 0,
+    "out_of_range_scores": 0
+  },
+  "learner_group_rules": {
+    "Completed": "final_result in {'Pass', 'Distinction'}",
+    "Engaged": "Not Completed AND active_days >= 15 AND assessments_submitted >= 2 AND total_clicks >= 150",
+    "At-Risk": "Not Completed AND (active_days < 15 OR assessments_submitted < 2 OR total_clicks < 150)"
+  },
+  "learner_group_counts": {
+    "Completed": 15385,
+    "At-Risk": 7672,
+    "Engaged": 6439
+  },
+  "final_result_counts_active": {
+    "Pass": 12361,
+    "Withdrawn": 7067,
+    "Fail": 7044,
+    "Distinction": 3024
+  },
+  "assumptions": [
+    "Pre-start unregistrations (date_unregistration <= 0, n=3,097) are excluded from the active-course cohort so drop-off metrics measure learners who actually entered Day 0+ of a module.",
+    "Exact duplicate rows in studentVle.csv (n=787,170) are removed; distinct rows sharing (student, site, date) with different click counts are preserved.",
+    "Courses use OULAD relative days where Day 0 is official module start; negative days represent pre-start orientation access.",
+    "Week index is computed as floor(day / 7); Days 0-28 represent Weeks 0-4 (first 4 active weeks).",
+    "Engaged non-completers represent active learners who persisted through 15+ days, 150+ clicks, and 2+ assessments yet failed or withdrew later."
+  ]
+}
